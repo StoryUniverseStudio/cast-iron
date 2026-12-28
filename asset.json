@@ -1,0 +1,23 @@
+{
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.0.0/asset.schema.json",
+  "schema": 1,
+  "name": "cast-iron",
+  "title": "Cast iron",
+  "description": "Dark, slightly rough cast iron for Blender and Cycles.",
+  "version": "1.0.0",
+  "type": "material",
+  "license": "CC0-1.0",
+  "repository": "https://github.com/StoryUniverseStudio/cast-iron",
+  "blender": {
+    "tested": "5.3"
+  },
+  "sources": [
+    {
+      "title": "Metal 046B",
+      "author": "ambientCG",
+      "url": "https://ambientcg.com/a/Metal046B",
+      "license": "CC0-1.0",
+      "download": "https://ambientcg.com/get?file=Metal046B_8K-JPG.zip"
+    }
+  ]
+}
