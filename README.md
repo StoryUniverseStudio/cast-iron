@@ -49,7 +49,7 @@ All textures were made by [ambientCG](https://ambientcg.com/) and released under
 
 | Used for | Texture | Original | Also listed at | Download used |
 |---|---|---|---|---|
-| Cast iron | Metal 046B | [ambientCG](https://ambientcg.com/a/Metal046B) | [CC0 Textures](https://cc0-textures.com/t/cc0t-metal-046b) | [8K JPG](https://ambientcg.com/get?file=Metal046B_8K-JPG.zip) |
+| Cast iron | Metal 046B | [ambientCG](https://ambientcg.com/a/Metal046B) | [CC0 Textures](https://cc0-textures.com/t/cc0t-metal-046-b) | [8K JPG](https://ambientcg.com/get?file=Metal046B_8K-JPG.zip) |
 
 See [ambientCG's licence page](https://docs.ambientcg.com/license/) for their terms.
 
